@@ -1,0 +1,13 @@
+ Volume in drive C has no label.
+ Volume Serial Number is BAF2-366D
+
+ Directory of C:\Users\samoylenko_d\JavaScript-P63\folder
+
+07.12.2026  17:46    <DIR>          .
+07.12.2026  17:24    <DIR>          ..
+07.12.2026  17:46                 0 dir.txt
+07.12.2026  17:45             6ÿ521 file.txt
+07.12.2026  16:40             6ÿ515 git-copy.txt
+07.12.2026  16:40             6ÿ515 git.txt
+               4 File(s)         19ÿ551 bytes
+               2 Dir(s)   2ÿ403ÿ360ÿ768 bytes free
